@@ -1,4 +1,4 @@
-const FILES = ["/dm-desk/assets/die-Cd4Ni1Yk.svg","/dm-desk/assets/journal-vhnofsT4.jpg","/dm-desk/assets/valley-CrTRTIj8.jpg","/dm-desk/assets/walnut-pvGay959.jpg","/dm-desk/assets/spine-BiYxn6jA.jpg","/dm-desk/assets/index-CpEo4MhO.css","/dm-desk/assets/storage-kzvgweLo.js","/dm-desk/assets/index-D0wTrjf4.js","/dm-desk/index.html","/dm-desk/desk.svg","/dm-desk/desk.webmanifest"], BUILD_ID = "40b4a3fc935c3bed82adb5fd592c1c755f9050c615f912c902dc470749be8821"
+const FILES = ["/dm-desk/assets/die-Cd4Ni1Yk.svg","/dm-desk/assets/journal-vhnofsT4.jpg","/dm-desk/assets/valley-CrTRTIj8.jpg","/dm-desk/assets/walnut-pvGay959.jpg","/dm-desk/assets/spine-BiYxn6jA.jpg","/dm-desk/assets/index-CpEo4MhO.css","/dm-desk/assets/storage-VYIIidQt.js","/dm-desk/assets/index-DL5AZESj.js","/dm-desk/index.html","/dm-desk/desk.svg","/dm-desk/desk.webmanifest"], BUILD_ID = "5c6c40c33ab28fad308a2b74c457756ed8cd4ff22499dcea39dfd316a644d2f6"
 // Vite inserts an immutable list of build files and its cache name.
 const base = new URL(self.registration.scope).pathname
 const prefix = base === '/' ? 'dm-desk-shell-' : 'dm-desk-project-'+encodeURIComponent(base)+'-'
